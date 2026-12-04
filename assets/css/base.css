@@ -1,0 +1,35 @@
+/* ===== SELF-HOSTED FONTS (drop woff2 files into assets/fonts/) ===== */
+@font-face{font-family:"Manrope";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/Manrope-600.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/Manrope-700.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/Inter-400.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/Inter-600.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:400;font-style:normal;font-display:swap;src:url(../fonts/IBMPlexSansArabic-400.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/IBMPlexSansArabic-600.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans Arabic";font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/IBMPlexSansArabic-700.woff2) format("woff2")}
+/* ===== BASE ===== */
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{background:var(--bg);color:var(--body);font:400 16px/1.55 var(--fb);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--fh);color:var(--cream);font-weight:700}
+h1{font-size:clamp(34px,4.2vw,50px);line-height:1.14;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.25;letter-spacing:-.01em}
+h3{font-size:clamp(20px,2vw,24px);line-height:1.3;font-weight:600;letter-spacing:-.01em}
+.gold{color:var(--gold)}.mut{color:var(--mut)}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:var(--pad)}
+.sec{padding-block:var(--sec)}.alt{background:rgba(249,246,239,.03)}
+.lead{font-size:clamp(17px,1.7vw,20px);line-height:1.6;max-width:56ch}
+.head{max-width:720px;margin-bottom:48px}.head h2{margin-bottom:16px}
+.label{font:500 12px/1.4 var(--fb);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.fu{opacity:1}.js .fu{opacity:0;transform:translateY(16px);transition:opacity .4s var(--ease),transform .4s var(--ease)}.js .fu.in{opacity:1;transform:none}
+
+/* ===== ARABIC / RTL overrides: AR uses IBM Plex Sans Arabic only, no letter-spacing, no uppercase ===== */
+html[lang=ar]{--fh:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;--fb:var(--fh)}
+[lang=ar] body{line-height:1.8}
+[lang=ar] h1{line-height:1.3;letter-spacing:0}[lang=ar] h2{line-height:1.45;letter-spacing:0}[lang=ar] h3{line-height:1.5;letter-spacing:0}
+[lang=ar] .label,[lang=ar] .lang,[lang=ar] .btn{letter-spacing:0;text-transform:none}
+[lang=ar] .logo{font-family:Manrope,"Segoe UI",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+[lang=ar] .num{font-family:Manrope,"Segoe UI",sans-serif}
+[lang=ar] .disc,[lang=ar] .risk{line-height:1.7}

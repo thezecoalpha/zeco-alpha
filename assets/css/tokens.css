@@ -1,0 +1,7 @@
+/* ===== TOKENS (tokens.css in Phase 2) ===== */
+:root{--bg:#1c1c1c;--mut:#a8a8a8;--gold:#d4af37;--cream:#f9f6ef;
+--body:rgba(249,246,239,.85);--surf:rgba(249,246,239,.04);--bd:rgba(249,246,239,.08);--bd2:rgba(249,246,239,.14);--bdg:rgba(212,175,55,.45);
+--sh:inset 0 1px 0 rgba(249,246,239,.04),0 20px 40px -20px rgba(0,0,0,.6);
+--glow:0 0 0 1px rgba(212,175,55,.35),0 12px 40px -8px rgba(212,175,55,.25);
+--rb:10px;--rc:16px;--rl:24px;--ease:cubic-bezier(.2,.7,.2,1);--sec:112px;--pad:40px;
+--fh:Manrope,"Segoe UI",system-ui,sans-serif;--fb:Inter,"Segoe UI",system-ui,sans-serif}
